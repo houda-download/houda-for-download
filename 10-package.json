@@ -1,0 +1,16 @@
+{
+  "name": "houda-for-download",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Houda for Download - front end plus the server that actually downloads video and audio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
